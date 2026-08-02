@@ -1,10 +1,7 @@
 ## Hi there 👋 I'm Muhammad Debaj Haider
 
-<div align="center">
-  <p>
-    I am an undergraduate student passionate about bridging graphic design, software development, and artificial intelligence. Combining hands-on experience in visual design, client relations, and generative AI workflows. My goal is to leverage code, design principles, and AI tools to build intelligent, scalable digital solutions.
-  </p>
-</div>
+I’m an undergraduate student passionate about **Graphics design, coding, and artificial intelligence**. I enjoy combining creativity with technology to build clean, intuitive, and impactful digital solutions. I’m continuously learning, experimenting with new tools, and turning ideas into practical projects.
+
 <p align="center">
   <a href="https://www.linkedin.com/in/debajhaider">LinkedIn</a> | 
   <a href="https://www.fiverr.com/debaj_haider">Fiverr</a> | 
